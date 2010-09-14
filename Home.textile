@@ -1,1 +1,5 @@
 Welcome to the java-uuid-generator wiki!
+
+Java Uuid Generator is a java library (and a bundled simple command-line utility for invoking it) that allows you to construct standard UUIDs using any of the standard mechanisms.
+
+For documentation, you may want to check out [[ JUG Product Page|http://wiki.fasterxml.com/JugHome ]] at FasterXML.com.
