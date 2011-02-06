@@ -4,7 +4,7 @@ Java Uuid Generator is a java library (and a bundled simple command-line utility
 
 === Documentation ===
 
-* 3.1.0: [[JavaDoc | http://FasterXML.github.com/java-uuid-generator/javadoc/3.1.0/]]
+* 3.1.0: [[JavaDoc | http://cowtowncoder.github.com/java-uuid-generator/javadoc/3.1.0/]]
 
 For more documentation, you may want to check out JUG product page (http://wiki.fasterxml.com/JugHome) at FasterXML.com.
 
