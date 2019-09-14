@@ -1,15 +1,15 @@
-== Home: Java UUID Generator (JUG) ==
+## Home: Java UUID Generator (JUG)
 
 Java Uuid Generator is a java library (and a bundled simple command-line utility for invoking it) that allows you to construct standard UUIDs using any of the standard mechanisms.
 
-=== Documentation ===
+## Documentation
 
 * 3.2: [JavaDoc](http://cowtowncoder.github.com/java-uuid-generator/javadoc/3.2/)
 * 3.1: [JavaDoc](http://cowtowncoder.github.com/java-uuid-generator/javadoc/3.1.3/)
 
 For more documentation, you may want to check out [[JUG product page | http://wiki.fasterxml.com/JugHome]] at FasterXML.com.
 
-=== Artifacts ===
+## Artifacts
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
