@@ -4,16 +4,17 @@ Java Uuid Generator is a java library (and a bundled simple command-line utility
 
 ## Documentation
 
-* 3.2: [JavaDoc](http://cowtowncoder.github.com/java-uuid-generator/javadoc/3.2/)
-* 3.1: [JavaDoc](http://cowtowncoder.github.com/java-uuid-generator/javadoc/3.1.3/)
+### Javadocs
 
-For more documentation, you may want to check out [[JUG product page | http://wiki.fasterxml.com/JugHome]] at FasterXML.com.
+
+* 3.2: [JavaDoc](https://cowtowncoder.github.io/java-uuid-generator/javadoc/3.2/)
 
 ## Artifacts
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
-New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](https://repo1.maven.org/).
 Here are quick links to the central Maven repository for manual downloading:
 
-* 3.2.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/3.2.0/java-uuid-generator-3.2.0.jar)
+* 4.0.1: [jar](https://repo2.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/4.0.1/java-uuid-generator-4.0.1.jar)
+* 3.3.0: [jar](https://repo2.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/3.3.0/java-uuid-generator-3.3.0.jar)
