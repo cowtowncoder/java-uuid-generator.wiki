@@ -6,9 +6,9 @@ Java Uuid Generator is a java library (and a bundled simple command-line utility
 
 ### Javadocs
 
-* 4.1: [JavaDoc](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.1/)
-* 4.0: [JavaDoc](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.0/)
-* 3.2: [JavaDoc](https://cowtowncoder.github.io/java-uuid-generator/javadoc/3.2/) (note: same for 3.3, no API changes)
+* [4.1 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.1/)
+* [4.0 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.0/)
+* [3.2 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/3.2/) (note: same for 3.3, no API changes)
 
 ## Artifacts
 
