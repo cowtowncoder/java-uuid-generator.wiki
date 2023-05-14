@@ -6,6 +6,7 @@ Java Uuid Generator is a java library (and a bundled simple command-line utility
 
 ### Javadocs
 
+* [4.2 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.2/)
 * [4.1 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.1/)
 * [4.0 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/4.0/)
 * [3.2 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/3.2/) (note: same for 3.3, no API changes)
@@ -17,6 +18,7 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](https://repo1.maven.org/).
 Here are quick links to the central Maven repository for manual downloading:
 
+* 4.2(.0): [jar](https://repo1.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/4.2.0/java-uuid-generator-4.2.0.jar)
 * 4.1(.1): [jar](https://repo1.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/4.1.1/java-uuid-generator-4.1.1.jar)
 * 4.0.1: [jar](https://repo1.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/4.0.1/java-uuid-generator-4.0.1.jar)
 * 3.3.0: [jar](https://repo1.maven.org/maven2/com/fasterxml/uuid/java-uuid-generator/3.3.0/java-uuid-generator-3.3.0.jar)
