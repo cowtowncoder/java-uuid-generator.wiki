@@ -4,6 +4,10 @@ Java Uuid Generator is a java library (and a bundled simple command-line utility
 
 ## Documentation
 
+### Release Notes
+
+* [5.0 Release notes](Release-Notes-5.0)
+
 ### Javadocs
 
 * [5.0 Javadocs](https://cowtowncoder.github.io/java-uuid-generator/javadoc/5.0/)
