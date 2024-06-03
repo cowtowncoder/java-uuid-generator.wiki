@@ -1,6 +1,6 @@
 ## Java UUID Generator 5.x Release notes
 
-### 5.1.0 (not yet released)
+### 5.1.0 (02-Jun-2024)
 
 * [#99](../issues/99): New factory method to create TimeBasedEpochRandomGenerator
 * [#105](../issues/105): `UUIDUtil.extractTimestamp()` is broken for versions 1 and 6
