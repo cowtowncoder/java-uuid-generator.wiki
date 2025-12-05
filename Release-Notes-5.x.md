@@ -1,5 +1,10 @@
 ## Java UUID Generator 5.x Release notes
 
+### 5.2.0 (05-Dec-2025)
+
+* [#124](../issues/124): `TimeBasedEpochGenerator` should prevent overflow
+* [#139](../issues/139): Upgrade tests from JUnit 4 to JUnit 5
+
 ### 5.1.0 (02-Jun-2024)
 
 * [#99](../issues/99): New factory method to create TimeBasedEpochRandomGenerator
