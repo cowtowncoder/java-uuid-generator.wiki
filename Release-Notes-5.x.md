@@ -1,5 +1,10 @@
 ## Java UUID Generator 5.x Release notes
 
+### 5.2.1 (not yet released)
+
+* [#149](../issues/149): EthernetAddress(long) retains bits outside the documented address range
+* [#155](../pull/155): Reject trailing groups in EthernetAddress string parsing
+
 ### 5.2.0 (05-Dec-2025)
 
 * [#124](../issues/124): `TimeBasedEpochGenerator` should prevent overflow
