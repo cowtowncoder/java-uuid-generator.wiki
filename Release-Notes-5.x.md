@@ -1,6 +1,6 @@
 ## Java UUID Generator 5.x Release notes
 
-### 5.2.1 (23-Dec-2025)
+### 5.2.1 (23-Dec-2026)
 
 * [#149](../issues/149): EthernetAddress(long) retains bits outside the documented address range
 * [#153](../pull/153): Seed clock sequence and Jug dummy node id from `SecureRandom`
