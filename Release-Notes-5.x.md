@@ -1,5 +1,9 @@
 ## Java UUID Generator 5.x Release notes
 
+### 5.3.0 (not yet released)
+
+* [#156](../pull/156): Reject unpaired surrogates in `NameBasedGenerator.generate(String)`
+
 ### 5.2.1 (23-Dec-2026)
 
 * [#149](../issues/149): EthernetAddress(long) retains bits outside the documented address range
